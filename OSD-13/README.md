@@ -1,6 +1,6 @@
 # Spaceflight-Induced Gene Expression Changes: A Transcriptomic Analysis of NASA OSDR Data
 
-**ISS’de mikrogravite altında uyarılan insan T hücrelerinde erken yanıt daha zayıf görünüyor.** 18.139 genin 12’sinde ifade daha düşük bulundu (BH FDR < 0,05). Aynı eşiği geçen artış yoktu. Bu sonuç, 90 dakikalık hücresel yanıtla sınırlıdır.
+**ISS’de mikrogravite altında uyarılan insan T hücrelerinde erken yanıt daha zayıf görünüyor.** 18.139 genin 12’sinde ifade daha düşük bulundu (BH FDR < 0,05). Aynı eşiği geçen artış yoktu.
 
 ## Deney ve karşılaştırma
 
